@@ -1,0 +1,20 @@
+{
+  "name": "MBIDINO Serge Hervé Junior",
+  "title_fr": "Directeur Général",
+  "title_en": "Chief Executive Officer",
+  "phone": "+237698365273",
+  "whatsapp": "237698365273",
+  "email": "dg@ubixel.com",
+  "location": "Yaoundé, Cameroun",
+  "company": "UBIXEL",
+  "tagline": "L'innovation sans limites",
+  "website": "https://www.ubixel.com",
+  "logo": "assets/logo.png",
+  "socials": {
+    "linkedin": "https://www.linkedin.com/company/VOTRE-PAGE-LINKEDIN",
+    "tiktok": "https://www.tiktok.com/@VOTRE-COMPTE",
+    "facebook": "https://www.facebook.com/VOTRE-PAGE",
+    "instagram": "https://www.instagram.com/VOTRE-COMPTE",
+    "x": "https://x.com/VOTRE-COMPTE"
+  }
+}
